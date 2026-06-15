@@ -1,0 +1,6 @@
+###
+GET http://localhost:3000/usuarios
+
+
+###
+GET http://localhost:3000/{userId}/reunioes?dataInicio=2026-06-30T18:00:00&dataFim=2026-06-30T21:00:00
